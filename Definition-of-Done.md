@@ -7,3 +7,6 @@ Insert Definition of Done here
 * Previous coordinate inputs are visible
 * The player can not input the same coordinate twice
 * The game ends when one player loses all their ships 
+* Unit tests pass for new features
+* Code is peer reviewed
+* Documentation is updated for Battleship
