@@ -5,7 +5,8 @@ User Stories:
 - As a: User
   I would like to: be able to choose a coordinate to attack
   In order to: attack the other player's ship
-- As a user, I would like to choose the locations of my 3 ships before selecting my first attack in order customize my defensive strategy.
+3. As a user, I want to choose the locations of my 3 ships before selecting my first attack so that I can customize my defensive strategy.
+4. As a user, I want my opponent to randomly choose it's own ship locations so that each game is different.
 - As a: User
   I would like to: keep track of hits and misses on my board and the opponent's board
   In order to: attack new coordinates
