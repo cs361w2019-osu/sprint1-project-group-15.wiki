@@ -1,5 +1,4 @@
-# Brainstorming for User Interface Upgrade
-## Designing Principals
+### Designing Principals
 * Modern web-browser on a laptop, approximately 16:9 (with some fluidity)
 * Mouse and Touch input should be considered
 * All relevant information easily accessible and appropriately labelled
@@ -9,7 +8,7 @@
 * User should be able to process the current state of the game given what's currently displayed
 * Screen space should be fully utilized and aesthetically pleasing
 
-## Design Ideas
+### Design Ideas
 * Splash screen with a logo
 * New game button to start playing
 * Rules/how-to-play to assist learn-ability
