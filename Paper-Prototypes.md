@@ -1,0 +1,8 @@
+## Jack Barnes
+
+**Prototype 1**
+![cs361-paperproto1-barnesj](https://user-images.githubusercontent.com/43552143/52170537-eeb78a80-2700-11e9-9fb7-097544d72f3c.png)
+**Prototype 2**
+![cs361-paperproto2-barnesj](https://user-images.githubusercontent.com/43552143/52170538-eeb78a80-2700-11e9-8aac-a63e1d9b3173.png)
+**Prototype 3**
+![cs361-paperproto3-barnesj](https://user-images.githubusercontent.com/43552143/52170536-eeb78a80-2700-11e9-9ae0-b8505b03a7a2.png)
