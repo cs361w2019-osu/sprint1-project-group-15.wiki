@@ -15,3 +15,12 @@
 ![Khoa's Design 2](ui_sketches/khoa-design2.jpg)
 **Prototype 3**
 ![Khoa's Design 3](ui_sketches/khoa-design3.jpg)
+
+## Rogers Dong
+
+**Prototype 1**
+![Rogers' Design 1](ui_sketches/rog-1.jpg)
+**Prototype 2**
+![Rogers' Design 2](ui_sketches/rog-2.jpg)
+**Prototype 3**
+![Rogers' Design 3](ui_sketches/rog-3.jpg)
