@@ -11,5 +11,7 @@
 
 **Prototype 1**
 ![Khoa's Design 1](ui_sketches/khoa-design1.jpg)
+**Prototype 2**
 ![Khoa's Design 2](ui_sketches/khoa-design2.jpg)
+**Prototype 3**
 ![Khoa's Design 3](ui_sketches/khoa-design3.jpg)
