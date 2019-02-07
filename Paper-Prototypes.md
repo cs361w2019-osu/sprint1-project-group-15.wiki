@@ -15,3 +15,22 @@
 ![Khoa's Design 2](ui_sketches/khoa-design2.jpg)
 **Prototype 3**
 ![Khoa's Design 3](ui_sketches/khoa-design3.jpg)
+
+## Rogers Dong
+
+**Prototype 1**
+![Rogers' Design 1](ui_sketches/rog-1.jpg)
+**Prototype 2**
+![Rogers' Design 2](ui_sketches/rog-2.jpg)
+**Prototype 3**
+![Rogers' Design 3](ui_sketches/rog-3.jpg)
+
+## Brad Goodlett
+
+**Prototype 1**
+![Goodletb Design 1 part 1](ui_sketches/goodletb1.jpg)
+![Goodletb Design 1 part 2](ui_sketches/goodletb1-1.jpg)
+**Prototype 2**
+![Goodletb Design 2](ui_sketches/goodletb2.jpg)
+**Prototype 3**
+![Goodletb Design 3](ui_sketches/goodletb3.jpg)
