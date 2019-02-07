@@ -12,3 +12,7 @@
 * Familiar with mouse input
 * Not looking for a large time investment
 * Likes winning
+
+
+### Additional Pages:
+[Brainstorming for UI Upgrade](https://github.com/cs361w2019-osu/sprint1-project-group-15/wiki/Brainstorming-for-User-Interface-Upgrade)
