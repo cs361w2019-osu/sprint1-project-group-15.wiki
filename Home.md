@@ -1,6 +1,6 @@
 Welcome to the wiki for Project Group 15 in CS361 Winter 2019!
 
-Group Members:
+### Group Members:
 * Jack Barnes
 * Rogers Dong
 * Bradley Goodlett
