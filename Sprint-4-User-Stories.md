@@ -1,6 +1,6 @@
 1. As a user, I want to play with a submarine, to add more variety to the game.
 - Conversation: A submarine will take up 5 blocks. It can be placed on the surface or submerged.
-- Confirmation:
+- Confirmation: Two JUnit tests are written to ensure the "sail" of the submarine is placed correctly. One checks for horizontal placement, the other does vertical. Captain's quarter test now includes testing the submarine as well.
 2. As a user, I want to place a submerged submarine under a ship, in order to add unpredictability to the game.
 - Conversation: A submerged submarine can be placed under a ship.
 - Confirmation:
