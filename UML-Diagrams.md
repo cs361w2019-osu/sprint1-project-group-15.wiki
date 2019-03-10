@@ -1,7 +1,7 @@
 ## Class Diagram (Before)
 
 ## Class Diagram (After)
-
+![UML Class Diagram](UML_Diagrams/BattleshipUML.png)
 ## State Diagram (After)
 
 ## Sequence Diagram (After) - Jack Barnes
