@@ -9,4 +9,4 @@
 - Confirmation:
 4. As a user, I want to fire a space laser, to attack the opponent's submarine.
 - Conversation: The space laser has the advantage over conventional bombs, in that it can penetrate water and ships. Therefore, it can attack a submerged submarine, even one placed under a surface ship. (Conventional bombs can still attack surfaced submarines, however). The option to use space lasers becomes available after player sinks the first opponent's ship.
-- Confirmation:
+- Confirmation: A JUnit test will be written to assure a submerged submarine is only hit after at least one enemy ship is sunk. Another test will check that the space laser hits both a ship and a submarine underneath. One final test will check that a submarine under a ship is not hit during the initial bomb phase.
