@@ -1,6 +1,6 @@
 ## Class Diagram (Before)
 
-## Class Diagram (After)
+## Class Diagram (After) - Brad Goodlett
 ![UML Class Diagram](UML_Diagrams/BattleshipUML.png)
 ## State Diagram (After)
 
