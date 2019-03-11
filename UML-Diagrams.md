@@ -1,4 +1,5 @@
-## Class Diagram (Before)
+## Class Diagram (Before) - Khoa Tran
+![UML Class Diagram - Before](UML_Diagrams/Class-Before.png)
 
 ## Class Diagram (After) - Brad Goodlett
 ![UML Class Diagram](UML_Diagrams/BattleshipUML.png)
