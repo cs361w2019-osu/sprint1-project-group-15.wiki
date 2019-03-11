@@ -3,7 +3,7 @@
 ## Class Diagram (After) - Brad Goodlett
 ![UML Class Diagram](UML_Diagrams/BattleshipUML.png)
 
-## State Diagram (After)
+## State Diagram (After) - Rogers Dong
 ![UML State Diagram](UML_Diagrams/StateDiagram.png)
 
 ## Sequence Diagram (After) - Jack Barnes
